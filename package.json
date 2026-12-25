@@ -1,7 +1,7 @@
 {
   "name": "khalidnaami-cli",
-  "version": "2.0.0",
-  "description": "Official Khalid Naami Terminal CLI (khalidnaami / kn) — 30-capability zero-dependency Node.js CLI with TrueColor ReplSkin, live Code-Mode MCP, offline Quant Greeks/Kelly/Sharpe engine, security/SEO auditing & terminal games.",
+  "version": "2.1.0",
+  "description": "Official zero-dependency Node.js Terminal CLI built exclusively for khalidnaami.com (khalidnaami / kn — 26 articles, 200 books, Zoro AI, Intelligence Graph, Mewtwo arcade, live Code-Mode MCP & offline Quant Greeks).",
   "type": "module",
   "bin": {
     "khalidnaami": "./bin/khalidnaami.mjs",

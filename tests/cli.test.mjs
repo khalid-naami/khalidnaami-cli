@@ -16,14 +16,13 @@ import {
 
 test('CLI metadata and argument parser', () => {
   assert.equal(CLI_NAME, 'khalidnaami');
-  assert.equal(CLI_VERSION, '2.0.0');
-  assert.equal(CLI_CAPABILITIES, 30);
+  assert.equal(CLI_VERSION, '2.1.0');
+  assert.equal(CLI_CAPABILITIES, 22);
 
-  const parsed = parseArgs(['search', 'polars', '--json', '--no-cache', '--limit', '5']);
-  assert.deepEqual(parsed.positionals, ['search', 'polars']);
+  const parsed = parseArgs(['zoro', 'polars', '--json', '--no-cache']);
+  assert.deepEqual(parsed.positionals, ['zoro', 'polars']);
   assert.equal(parsed.format, 'json');
   assert.equal(parsed.noCache, true);
-  assert.equal(parsed.flags.limit, '5');
 });
 
 test('Black-Scholes-Merton pricing & put-call parity', () => {
@@ -55,6 +54,6 @@ test('MCP client config generator and TrueColor artwork', () => {
 test('dispatch offline commands succeed cleanly', async () => {
   assert.equal(await dispatch(['--version', '--json']), 0);
   assert.equal(await dispatch(['greeks', '100', '100', '30', '20', '4', '--json']), 0);
-  assert.equal(await dispatch(['chess', '--move', 'e2e4', '--json']), 0);
+  assert.equal(await dispatch(['game', '--json']), 0);
   assert.equal(await dispatch(['mcp', 'config', 'antigravity', '--json']), 0);
 });
