@@ -80,6 +80,7 @@ jobs:
           TAG_NAME: ${{ github.event.inputs.tag || github.ref_name }}
         run: |
           gh release create "$TAG_NAME" dist-cli/* \
+            --repo "$GITHUB_REPOSITORY" \
             --title "khalidnaami CLI $TAG_NAME" \
             --notes "Standalone native Rust binaries for Windows, macOS, and Linux with SHA-256 verification." \
-            --latest || gh release upload "$TAG_NAME" dist-cli/* --clobber
+            --latest || gh release upload "$TAG_NAME" dist-cli/* --repo "$GITHUB_REPOSITORY" --clobber
