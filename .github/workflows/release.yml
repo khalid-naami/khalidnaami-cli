@@ -32,12 +32,12 @@ jobs:
             bin: khalidnaami
             asset: khalidnaami-linux-x64
             run_tests: true
-          - os: macos-14
+          - os: macos-latest
             target: aarch64-apple-darwin
             bin: khalidnaami
             asset: khalidnaami-macos-arm64
             run_tests: true
-          - os: macos-14
+          - os: macos-latest
             target: x86_64-apple-darwin
             bin: khalidnaami
             asset: khalidnaami-macos-x64
