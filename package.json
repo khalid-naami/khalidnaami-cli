@@ -1,0 +1,46 @@
+{
+  "name": "khalidnaami-cli",
+  "version": "2.0.0",
+  "description": "Official Khalid Naami Terminal CLI (khalidnaami / kn) — 30-capability zero-dependency Node.js CLI with TrueColor ReplSkin, live Code-Mode MCP, offline Quant Greeks/Kelly/Sharpe engine, security/SEO auditing & terminal games.",
+  "type": "module",
+  "bin": {
+    "khalidnaami": "./bin/khalidnaami.mjs",
+    "kn": "./bin/khalidnaami.mjs"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/khalidnaami.mjs",
+    "test": "node --test tests/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "khalidnaami",
+    "kronvex",
+    "cli",
+    "terminal",
+    "repl",
+    "mcp",
+    "quantitative-finance",
+    "black-scholes",
+    "options-greeks",
+    "zero-dependencies"
+  ],
+  "author": "Khalid Naami <research@khalidnaami.com>",
+  "license": "MIT",
+  "homepage": "https://khalidnaami.com/cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khalid-naami/khalidnaami-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/khalid-naami/khalidnaami-cli/issues"
+  }
+}

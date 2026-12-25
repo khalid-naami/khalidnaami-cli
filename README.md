@@ -1,24 +1,8 @@
-# khalidnaami-cli
+# khalidnaami CLI (`khalidnaami` / `kn` v2.0.0)
 
-Official standalone **Rust CLI** (`khalidnaami` v1.0.0) for **[khalidnaami.com](https://khalidnaami.com)** — built by [Khalid Naami](https://khalidnaami.com), Founder of [KRONVEX](https://kronvex.org).
+Official zero-dependency Node.js Terminal CLI for **[khalidnaami.com](https://khalidnaami.com)** & **[mcp.khalidnaami.com/mcp](https://mcp.khalidnaami.com/mcp)** — 30 capabilities, TrueColor `ReplSkin`, 4 brand themes, deterministic `--json` & `--output-format stream-json` agent protocols, offline Quantitative Finance math engine, Security/SEO auditing, and terminal games.
 
-[![Rust](https://img.shields.io/badge/Language-Rust%202021-orange?style=for-the-badge&logo=rust)](./Cargo.toml)
-[![MCP Powered](https://img.shields.io/badge/MCP-mcp.khalidnaami.com%2Fmcp-0ea5e9?style=for-the-badge)](https://khalidnaami.com/mcp)
-[![Agent Ready](https://img.shields.io/badge/Agent--Native---json%20%2B%20SKILL.md-10b981?style=for-the-badge)](./SKILL.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge)](./LICENSE)
-
----
-
-## Highlights
-
-- **Single Native Rust Binary:** Zero runtime dependencies (no Node.js, no Python, no OpenSSL — uses pure `rustls`).
-- **Interactive REPL + `--json` Agent Mode:** Run `khalidnaami` interactively or pass `--json` to any subcommand for deterministic automation.
-- **Live Code-Mode MCP Search:** Queries `https://mcp.khalidnaami.com/mcp` directly across 26 quantitative finance/AI/macro blog posts, 200 curated books, resume, and projects.
-- **Offline Black-Scholes & 2nd-Order Greeks Engine:** Computes Call/Put prices + **Delta, Gamma, Vega, Theta, Rho, Vanna, and Charm** natively in microseconds.
-
----
-
-## Quick Install
+## 1-Command Installation (Node.js >= 18, 0 Dependencies)
 
 ### Windows (PowerShell)
 ```powershell
@@ -26,37 +10,32 @@ irm https://khalidnaami.com/cli/install.ps1 | iex
 ```
 
 ### macOS / Linux
-```bash
+```sh
 curl -fsSL https://khalidnaami.com/cli/install.sh | sh
 ```
 
-### Build from Source (Rust)
-```bash
-cargo install --git https://github.com/khalid-naami/khalidnaami-cli
+### Zero-Install
+```sh
+curl -fsSLO https://khalidnaami.com/cli/khalidnaami.mjs && node khalidnaami.mjs doctor
 ```
 
----
+## Highlights (30 Capabilities)
+- **Interactive TrueColor `ReplSkin`:** Run `khalidnaami` or `kn` for persistent history, Tab autocomplete, 4 palettes (`quant`, `obsidian`, `crimson`, `matrix`), `/crest`, `/theme`, and `/json`.
+- **Live Code-Mode MCP:** `doctor`, `profile`, `search "<q>"`, `blog [list|read <slug|#>]`, `books [read|toread|search]`, `resume`, `projects`, `timeline`, `mcp [discover|tools|call|config]`.
+- **Offline Quantitative Finance Engine:** `greeks` (Black-Scholes + Delta/Gamma/Vega/Theta/Rho/Vanna/Charm), `kelly`, `sharpe`, `compound`.
+- **Local AI, Security & DevOps:** `chat` (local Ollama), `bench` (SHA-256 MB/s + Prime Sieve + AI Tier), `scan` (secret leak detector), `audit <url>` (Security Headers + SEO/GEO/AEO), `hash`, `tree`.
+- **Terminal Arcade:** `chess` (Alpha-Beta AI), `quiz --lang en|fr|ar`, `2048`.
 
-## Commands
-
-```bash
-khalidnaami                                      # Launch interactive REPL
-khalidnaami doctor                               # Probe khalidnaami.com & mcp.khalidnaami.com
-khalidnaami profile                              # Verified bio & KRONVEX pillars
-khalidnaami search "polars" --category blog      # Live Code-Mode MCP fuzzy search
-khalidnaami blog                                 # List all published articles
-khalidnaami blog read 1                          # Read full article Markdown in terminal
-khalidnaami books --filter taleb                 # Search 200 curated books
-khalidnaami resume                               # Experience, education & selected articles
-khalidnaami mcp config antigravity               # Generate MCP config for 8 AI clients
-khalidnaami greeks 580 600 30 22 4.5             # Offline Black-Scholes + Vanna & Charm
-khalidnaami greeks 580 600 30 22 4.5 --json      # Deterministic JSON output
+## Testing
+```sh
+npm test
 ```
-
----
 
 ## Links
+- CLI Docs: https://khalidnaami.com/cli
+- MCP Hub: https://khalidnaami.com/mcp
+- Website: https://khalidnaami.com
+- KRONVEX: https://kronvex.org
 
-- **CLI Hub:** [https://khalidnaami.com/cli](https://khalidnaami.com/cli)
-- **Official MCP Server:** [khalidnaami-mcp](https://github.com/khalid-naami/khalidnaami-mcp)
-- **Agent Skill:** [SKILL.md](./SKILL.md)
+## License
+MIT — Khalid Naami (`research@khalidnaami.com`)
